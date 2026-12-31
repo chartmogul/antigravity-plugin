@@ -4,7 +4,7 @@
   "displayName": "ChartMogul",
   "version": "0.1.0",
   "description": "Access subscription analytics, customer and billing data, and update customers and CRM data in ChartMogul from Antigravity.",
-  "logo": "assets/logo.svg",
+  "logo": "assets/logo.png",
   "suggestedPrompts": [
     "What was our MRR at the end of last month, and how did it move?",
     "Which customers churned in the last 30 days, and how much MRR did we lose?",
