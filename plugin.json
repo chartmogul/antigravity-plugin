@@ -1,0 +1,22 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "chartmogul",
+  "displayName": "ChartMogul",
+  "version": "0.1.0",
+  "description": "Access subscription analytics, customer and billing data, and update customers and CRM data in ChartMogul from Antigravity.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "What was our MRR at the end of last month, and how did it move?",
+    "Which customers churned in the last 30 days, and how much MRR did we lose?",
+    "Add a note to a customer saying we discussed their renewal"
+  ],
+  "author": {
+    "name": "ChartMogul",
+    "email": "support@chartmogul.com",
+    "url": "https://chartmogul.com"
+  },
+  "homepage": "https://help.chartmogul.com/article/348-chartmogul-mcp-server",
+  "repository": "https://github.com/chartmogul/antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["chartmogul", "subscription-analytics", "mrr", "churn", "revenue", "saas-metrics", "crm", "mcp"]
+}

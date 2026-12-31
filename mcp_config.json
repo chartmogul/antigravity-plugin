@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "chartmogul": {
+      "serverUrl": "https://mcp.chartmogul.com/?version=cm.3"
+    }
+  }
+}
